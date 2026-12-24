@@ -11,7 +11,7 @@ Ik ben Youp, developer uit Tilburg. Bij [HostYourAI](https://hostyourai.com) bou
 
 **[Olifantenpaadjes](https://olifantenpaadjes.app)** brengt de weggetjes door het gras in kaart die ontstaan omdat iedereen dezelfde bocht afsnijdt. [Zo is hij gemaakt.](https://youp.dev/werk/olifantenpaadjes)<br><sub>React Native, Expo, Supabase</sub>
 
-Uit 2024, toen dit nog nieuw voelde: [Julius](https://github.com/youpv/Ai-Conversatiebot), een Romein met wie je praat zonder knop, en een [afvalsorteerder](https://github.com/youpv/esp32-waste-sorter) met een camera die zegt in welke bak het hoort. De code staat er nog, ik werk er niet meer aan.
+**[Julius](https://youp.dev/werk/julius)** is een Romein met wie je hardop praat, zonder knop. Hij komt uit 2024. Het werk zat in de beurtwisseling en de wachttijd, en dat is nog steeds het lastige deel van een spraakagent. [De code](https://github.com/youpv/Ai-Conversatiebot) is gearchiveerd.<br><sub>JavaScript, Web Audio API</sub>
 
 Mailen kan in het Nederlands en het Engels: [contact@youp.dev](mailto:contact@youp.dev). Verder sta ik op [LinkedIn](https://www.linkedin.com/in/youp-verkooijen) en [X](https://x.com/youptuber).
 
